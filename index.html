@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Faizurrr Brooo 🖤</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: #f5e6bd;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+.gold { color: #d6b15e; }
+
+.slide {
+  display: none;
+  min-height: 100vh;
+  padding: 35px 20px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  animation: fade 0.8s ease;
+}
+
+.slide.active { display: flex; }
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h1, h2 {
+  font-family: 'Cinzel', serif;
+  color: #e5c477;
+}
+
+h1 {
+  font-size: clamp(2.3rem, 7vw, 5rem);
+  margin: 15px 0;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  margin-bottom: 20px;
+}
+
+p {
+  color: #d5c7a7;
+  line-height: 2;
+  font-size: 1rem;
+  max-width: 650px;
+  margin: 12px auto;
+}
+
+.card {
+  width: 100%;
+  max-width: 760px;
+  padding: 35px 25px;
+  background: linear-gradient(145deg, #17130b, #0b0b0b);
+  border: 1px solid #a88642;
+  border-radius: 18px;
+  box-shadow: 0 0 35px #c59a3730;
+}
+
+.crown {
+  font-size: 65px;
+  margin-bottom: 15px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { filter: drop-shadow(0 0 4px #b58a32); }
+  to { filter: drop-shadow(0 0 18px #e6bd5b); }
+}
+
+button {
+  background: linear-gradient(135deg, #f2d28b, #b88a32);
+  color: #100d06;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 27px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 12px 6px;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 20px #d5ae57;
+}
+
+.line {
+  width: 100px;
+  height: 2px;
+  background: #c6a04c;
+  margin: 20px auto;
+}
+
+.photo-grid {
+  width: 100%;
+  max-width: 850px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 25px auto;
+}
+
+.photo {
+  padding: 10px 10px 18px;
+  background: #17140e;
+  border: 1px solid #9e7b36;
+  box-shadow: 0 5px 25px #000;
+  transform: rotate(-2deg);
+}
+
+.photo:nth-child(2) { transform: rotate(2deg); }
+
+.photo img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo small {
+  display: block;
+  padding-top: 12px;
+  color: #e3c477;
+  font-family: 'Cinzel', serif;
+}
+
+.dots {
+  color: #c7a04c;
+  letter-spacing: 9px;
+  margin-top: 25px;
+}
+
+footer {
+  color: #9c885d;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+#secretMessage {
+  display: none;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #a88642;
+  animation: fade 1s ease;
+}
+
+#secretMessage h2 {
+  margin-top: 15px;
+}
+
+@media(max-width:600px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+    max-width: 280px;
+  }
+
+  .photo img { height: 220px; }
+
+  .card { padding: 25px 17px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDE 1: BIRTHDAY WELCOME -->
+
+<section class="slide active" id="slide1">
+
+  <div class="gold">✦ ✧ ✦</div>
+  <div class="crown">👑</div>
+
+  <p class="gold">A SPECIAL DAY • A SPECIAL PERSON</p>
+
+  <h1>Happy Birthday</h1>
+  <h2>FAIZURRR BROOO!</h2>
+
+  <div class="line"></div>
+
+  <div class="card">
+    <p>
+      Today isn't just another day.
+      It's the birthday of someone who
+      makes life a little more memorable.
+    </p>
+
+    <p>
+      Get ready for a little surprise
+      made especially for you! 🖤
+    </p>
+
+    <button onclick="nextSlide()">
+      OPEN YOUR SURPRISE ✨
+    </button>
+  </div>
+
+  <footer>MADE WITH LOVE & A LITTLE BIT OF CHAOS 🖤</footer>
+  <div class="dots">● ○ ○</div>
+
+</section>
+
+
+<!-- SLIDE 2: BIRTHDAY MESSAGE -->
+
+<section class="slide" id="slide2">
+
+  <div class="crown">🥂</div>
+
+  <p class="gold">A LETTER FROM YOUR BEST FRIEND</p>
+
+  <h2>To My Favourite Bro!</h2>
+
+  <div class="line"></div>
+
+  <div class="card">
+
+    <p>Dear Faizurrr Brooo,</p>
+
+    <p>
+      Some people enter our lives and
+      make ordinary moments unforgettable.
+      You're definitely one of those people!
+    </p>
+
+    <p>
+      From our random conversations and
+      endless laughter to all the crazy
+      memories, every moment has its own
+      special place.
+    </p>
+
+    <p>
+      Thank you for being such an amazing
+      friend. May this new chapter bring you
+      success, happiness, peace and countless
+      reasons to smile.
+    </p>
+
+    <p>
+      Never stop being the wonderful person
+      you are. Keep shining and achieving
+      great things!
+    </p>
+
+    <div class="line"></div>
+
+    <h2>Stay Legendary! 👑</h2>
+
+    <p class="gold">
+      Once a best friend, always a best friend.
+    </p>
+
+  </div>
+
+  <button onclick="prevSlide()">← BACK</button>
+  <button onclick="nextSlide()">OUR MEMORIES 📸</button>
+
+  <div class="dots">○ ● ○</div>
+
+</section>
+
+
+<!-- SLIDE 3: MEMORIES + SECRET MESSAGE -->
+
+<section class="slide" id="slide3">
+
+  <div class="crown">📸</div>
+
+  <p class="gold">THE MOMENTS WE WILL NEVER FORGET</p>
+
+  <h2>Our Memories</h2>
+
+  <div class="line"></div>
+
+  <p>
+    Three pictures, countless memories
+    and unlimited stories!
+  </p>
+
+  <div class="photo-grid">
+
+    <div class="photo">
+      <img src="WhatsApp Image 2026-12-24 at 7.54.30 PM.jpg" alt="Memory one">
+      <small>OUR FIRST MEMORY</small>
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <h2>One More Thing...</h2>
+
+    <p>
+      Life may change, situations may change,
+      but the memories we created will always
+      remain special.
+    </p>
+
+    <h1>HAPPY BIRTHDAY!</h1>
+
+    <p class="gold">
+      Lots of wishes, laughter and happiness
+      from your best friend. 🖤
+    </p>
+
+    <h2>FAIZURRR BROOO 👑</h2>
+
+  </div>
+
+
+  <!-- ONE LAST SECRET BUTTON -->
+
+  <div class="card" style="margin-top:25px;">
+
+    <h2>One Last Secret... 🖤</h2>
+
+    <p>
+      There's something I haven't told you yet.
+      A little message, just for you!
+    </p>
+
+    <button id="secretButton" onclick="revealSecret()">
+      🔐 ONE LAST SECRET
+    </button>
+
+    <!-- HIDDEN MESSAGE -->
+
+    <div id="secretMessage">
+
+      <div class="line"></div>
+
+      <h2>You're Truly Special! 👑</h2>
+
+      <p>Hey Faizurrr Brooo!</p>
+
+      <p>
+        Just remember that you're one of the
+        most special people in my life.
+        No matter how busy life gets or how
+        far our journeys take us, I hope
+        our friendship always stays the same.
+      </p>
+
+      <p>
+        Thanks for all the laughter, silly
+        moments and unforgettable memories.
+      </p>
+
+      <h2>YOU'RE IRREPLACEABLE! 🖤</h2>
+
+      <p class="gold">
+        Once again, Happiest Birthday Brooo! 🎂
+      </p>
+
+      <div class="line"></div>
+
+      <p>WITH LOVE, YOUR BEST FRIEND ❤️</p>
+
+    </div>
+
+  </div>
+
+  <button onclick="prevSlide()">← BACK</button>
+  <button onclick="restart()">REPLAY ↻</button>
+
+  <div class="dots">○ ○ ●</div>
+
+  <footer>DESIGNED ESPECIALLY FOR YOU ✨</footer>
+
+</section>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+let currentSlide = 1;
+
+function showSlide(number) {
+
+  document.querySelectorAll('.slide').forEach(slide => {
+    slide.classList.remove('active');
+  });
+
+  document.getElementById('slide' + number)
+    .classList.add('active');
+
+  currentSlide = number;
+
+  window.scrollTo(0, 0);
+}
+
+function nextSlide() {
+  if (currentSlide < 3) {
+    showSlide(currentSlide + 1);
+  }
+}
+
+function prevSlide() {
+  if (currentSlide > 1) {
+    showSlide(currentSlide - 1);
+  }
+}
+
+function restart() {
+  document.getElementById('secretMessage').style.display = 'none';
+  document.getElementById('secretButton').style.display = 'inline-block';
+  showSlide(1);
+}
+
+function revealSecret() {
+
+  const message = document.getElementById('secretMessage');
+  const button = document.getElementById('secretButton');
+
+  message.style.display = 'block';
+  button.style.display = 'none';
+
+  setTimeout(() => {
+    message.scrollIntoView({
+      behavior: 'smooth',
+      block: 'center'
+    });
+  }, 100);
+
+}
+
+</script>
+
+</body>
+</html>
